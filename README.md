@@ -1,0 +1,6 @@
+- KS1 / KS2 toggle
+- one-card-at-a-time progression
+- flip interaction
+- typed responses
+- confidence checks
+- progress tracking
